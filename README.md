@@ -114,6 +114,17 @@ GET /api/signo?dia=21&mes=6
 4. Push a la rama (`git push origin feature/nueva-funcionalidad`)
 5. Abre un Pull Request
 
+## 📊 Estado del Proyecto
+
+- ✅ **Versión actual**: 1.0.0
+- ✅ **Estado**: Producción
+- ✅ **Última actualización**: Enero 2026
+- 🚧 **Próximas features**:
+  - Horóscopos diarios
+  - Compatibilidad entre signos
+  - Modo oscuro/claro
+  - API pública para desarrolladores
+
 ## 📄 Licencia
 
 Este proyecto está bajo la Licencia MIT. Ver el archivo `LICENSE` para más detalles.
