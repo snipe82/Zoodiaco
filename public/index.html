@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaBebita.com - Descubre tu Signo del Zodíaco</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="site-name">LaBebita.com</div>
+            <h1 class="title">🌟 Descubre tu Signo del Zodíaco</h1>
+            <p class="subtitle">Ingresa tu fecha de nacimiento y descubre qué estrella brilla en tu cielo</p>
+        </header>
+
+        <main class="main-content">
+            <div class="form-card">
+                <form id="zodiacForm" class="zodiac-form">
+                    <div class="input-group">
+                        <label for="dia" class="input-label">Día</label>
+                        <select id="dia" name="dia" class="input-select" required>
+                            <option value="">Selecciona día</option>
+                            <!-- Los días se generan dinámicamente con JavaScript -->
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="mes" class="input-label">Mes</label>
+                        <select id="mes" name="mes" class="input-select" required>
+                            <option value="">Selecciona mes</option>
+                            <option value="1">Enero</option>
+                            <option value="2">Febrero</option>
+                            <option value="3">Marzo</option>
+                            <option value="4">Abril</option>
+                            <option value="5">Mayo</option>
+                            <option value="6">Junio</option>
+                            <option value="7">Julio</option>
+                            <option value="8">Agosto</option>
+                            <option value="9">Septiembre</option>
+                            <option value="10">Octubre</option>
+                            <option value="11">Noviembre</option>
+                            <option value="12">Diciembre</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span class="btn-text">Descubrir mi Signo</span>
+                        <span class="btn-icon">✨</span>
+                    </button>
+                </form>
+            </div>
+
+            <div id="result" class="result-card hidden">
+                <div class="result-header">
+                    <div class="sign-symbol" id="signSymbol"></div>
+                    <h2 class="sign-name" id="signName"></h2>
+                </div>
+
+                <div class="result-details">
+                    <div class="detail-item">
+                        <span class="detail-label">Elemento:</span>
+                        <span class="detail-value" id="signElement"></span>
+                    </div>
+                    <div class="detail-item">
+                        <span class="detail-label">Características:</span>
+                        <span class="detail-value" id="signDescription"></span>
+                    </div>
+                </div>
+
+                <div class="result-decoration">
+                    <div class="stars">
+                        <span>⭐</span>
+                        <span>🌙</span>
+                        <span>⭐</span>
+                        <span>🌙</span>
+                        <span>⭐</span>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2024 LaBebita.com - Aplicación del Zodíaco - Hecha con ❤️</p>
+        </footer>
+    </div>
+
+    <div class="background-animation">
+        <div class="floating-stars">
+            <div class="star star1">⭐</div>
+            <div class="star star2">🌟</div>
+            <div class="star star3">✨</div>
+            <div class="star star4">⭐</div>
+            <div class="star star5">🌙</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
